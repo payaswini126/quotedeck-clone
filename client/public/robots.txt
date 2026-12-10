@@ -1,0 +1,6 @@
+# robots.txt for https://quotedeck-clone.vercel.app/
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://quotedeck-clone.vercel.app/sitemap.xml
